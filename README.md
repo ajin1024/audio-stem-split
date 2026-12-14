@@ -1,6 +1,6 @@
 # audio-stem-split（一句话拆分音轨）
 
-> **完全本地离线、不上传云端**的音轨分离 AI Skill：把本地音视频文件交给支持 Skill 的 AI 助手（Claude Code / Codex / Cursor / OpenClaw / Antigravity 等），**一句话自动路由**完成「去歌声只留口播」与「歌曲按乐器拆 2 / 4 / 6 轨」，并附带自动等长对齐、统一防削峰、逐轨电平体检与空轨 / 串轨复听提醒。
+> **完全本地离线、不上传云端**的音轨分离 AI Skill：把本地音视频文件交给支持 Skill 的 AI 助手（**推荐配合 GPT-6.3 Astra（Codex）运行**，同时兼容 Claude Code / Cursor / OpenClaw / Antigravity 等），**一句话自动路由**完成「去歌声只留口播」与「歌曲按乐器拆 2 / 4 / 6 轨」，并附带自动等长对齐、统一防削峰、逐轨电平体检与空轨 / 串轨复听提醒。
 
 ---
 
@@ -19,6 +19,11 @@
 - **结构化自检 JSON**：返回每条输出轨路径、帧数、RMS 电平、相对混音 dB、4× 过采样真峰值、SHA-256 及弱轨 / 共享信号复听标记（`possible_empty`、`weak_check_other`、`check_shared_signal`）。
 
 ---
+
+## 推荐搭配模型
+
+- **推荐模型**：**GPT-6.3 Astra（Codex）** — 本 Skill 的整套路由协议、异常排查与多轨自检流程均在 GPT-6.3 Astra 实测跑通，指令遵循和 JSON 结构化结果校验表现最稳。
+- 同时兼容支持标准 SKILL.md 的其他 Agent / 客户端（Claude Code / Cursor / OpenClaw / Antigravity 等）。
 
 ## 一、安装到你的 AI 助手
 
