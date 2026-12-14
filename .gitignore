@@ -1,0 +1,12 @@
+.venv/
+venv/
+models/
+runs/
+cache/
+tmp/
+__pycache__/
+*.pyc
+*.pyo
+*.part
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+# Install PyTorch first for your platform (CPU or CUDA), see README.md.
+demucs==4.0.1
+clearvoice==0.1.2
+numpy==1.26.4
+scipy>=1.11.0,<2.0
+soundfile>=0.12.1
+PyYAML>=6.0.1
